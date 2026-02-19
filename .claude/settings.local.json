@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(source:*)",
+      "Bash(timeout 8 uvicorn:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(echo:*)",
+      "Bash(kill:*)",
+      "Bash(MSYS_NO_PATHCONV=1 tasklist:*)",
+      "Bash(pip install:*)",
+      "Bash(ls:*)",
+      "Bash(venv/Scripts/pip.exe install groq)",
+      "Bash(find:*)"
+    ]
+  }
+}
